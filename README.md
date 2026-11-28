@@ -8,7 +8,7 @@ Chưa có ảnh thật. Khi thiếu ảnh, web hiện khung ghi "Cần thay ản
 
 | Tên file | Nội dung |
 |---|---|
-| `ambundu.jpg` | Người Ambundu |
+| `ambundu.jpg` | Nữ hoàng Njinga của Matamba (tranh khắc) |
 | `arts-semba.jpg` | Điệu Rebita |
 | `bakongo.jpg` | Người Bakongo |
 | `basketry.jpg` | Đồ đan lát truyền thống |
@@ -40,10 +40,10 @@ Chưa có ảnh thật. Khi thiếu ảnh, web hiện khung ghi "Cần thay ản
 | `muxima.jpg` | Đền thánh Muxima bên sông Kwanza |
 | `namibe.jpg` | Khu vực Namibe |
 | `ovimbundu.jpg` | Người Ovimbundu |
-| `samakaka.jpg` | Vải Samakaka nhiều màu |
+| `samakaka.jpg` | Họa tiết vải in châu Phi nhiều màu |
 | `sculpture.jpg` | Tượng điêu khắc truyền thống Angola |
-| `semba.jpg` | Cặp đôi nhảy điệu Semba |
-| `sona.jpg` | Nghệ thuật vẽ cát Sona của người Chokwe |
+| `semba.jpg` | Cặp đôi khiêu vũ |
+| `sona.jpg` | Hình vẽ Sona (lusona) của người Chokwe |
 | `tundavala.jpg` | Khe núi Tundavala |
 | `weaving.jpg` | Nghệ thuật dệt |
 | `wedding.jpg` | Lễ cưới truyền thống ở Angola |
